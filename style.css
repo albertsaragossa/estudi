@@ -1,0 +1,28 @@
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1f2430;--mute:#6b7280;--accent:#3b6cf6;--ok:#17a34a;--ko:#dc2626;--line:#e3e6ee}
+@media (prefers-color-scheme:dark){:root{--bg:#14161c;--card:#1d2029;--ink:#eceef4;--mute:#9aa1b2;--line:#2c3040;--accent:#6c91ff}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.2rem;max-width:640px;margin:auto}
+main{max-width:640px;margin:auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h2{margin:0 0 12px;font-size:1.2rem}
+label{display:block;font-size:.85rem;color:var(--mute);margin:10px 0 4px}
+select,input[type=text]{width:100%;padding:12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+button{font:inherit;padding:12px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.row>button{flex:1}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.checks label{display:flex;gap:8px;align-items:center;margin:0;padding:10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:1rem}
+.checks input{width:auto}
+.hint{color:var(--mute);font-size:.9rem}
+.verb{font-size:1.6rem;font-weight:700}
+.qline{display:flex;align-items:center;gap:10px;margin:16px 0 8px;font-size:1.4rem}
+.pron{white-space:nowrap}
+.fb{min-height:1.6em;margin:10px 0;font-weight:600}
+.fb.ok{color:var(--ok)}.fb.ko{color:var(--ko)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:12px}
+.bar>div{height:100%;background:var(--accent)}
+.score{font-size:2.4rem;font-weight:800;text-align:center;margin:8px 0}
+ul.err{padding-left:18px;margin:6px 0}
