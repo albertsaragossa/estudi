@@ -26,3 +26,15 @@ button.sec{background:transparent;color:var(--accent);border:1px solid var(--acc
 .bar>div{height:100%;background:var(--accent)}
 .score{font-size:2.4rem;font-weight:800;text-align:center;margin:8px 0}
 ul.err{padding-left:18px;margin:6px 0}
+.subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.subj{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 10px;font-size:1.1rem;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.subj .ico{font-size:2.2rem}
+.back{background:none;color:var(--accent);padding:6px 0;margin-bottom:8px}
+.topic{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.topic:first-of-type{border-top:0}
+.topic .info{flex:1}
+.topic button{padding:10px 14px}
+.qline input{flex:1;min-width:0}
+input[type=number]{width:100%;padding:12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+label.chk{display:flex;gap:8px;align-items:center;margin:0;padding:10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:1rem}
+label.chk input{width:auto}
