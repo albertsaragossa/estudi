@@ -1,5 +1,6 @@
 /* Francès · Present d'indicatiu. Per afegir un verb: una línia més a "verbs".
    forms = je, tu, il/elle/on, nous, vous, ils/elles. base:true = marcat per defecte. */
+Estudi.subjectIcon('Francès', '🇫🇷');
 Estudi.add(Estudi.conjugation({
   id: 'fr-present',
   subject: 'Francès',
